@@ -11,7 +11,7 @@ $ ./jargon-translator --fix parents_confusion
 > ready.
 ```
 
-**Live app:** `<PASTE_YOUR_STREAMLIT_CLOUD_URL_HERE>`
+**Live app:** `<https://jargon-translator-juuewdbqujbgg9kfdii4ds.streamlit.app/>`
 
 ---
 
